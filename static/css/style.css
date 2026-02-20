@@ -1,0 +1,52 @@
+/* General body and fonts */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container styling */
+.container {
+    max-width: 600px;
+    background: #ffffff11;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px #00000055;
+}
+
+/* Heading styling */
+h1 {
+    text-shadow: 2px 2px 5px #00000055;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* File input styling */
+input[type="file"], input[type="text"] {
+    background: #ffffff22;
+    border: 1px solid #ffffff55;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Button styling */
+.btn-upload {
+    background: #ff758c;
+    background: linear-gradient(to right, #ff7eb3, #ff758c);
+    border: none;
+    font-weight: bold;
+    transition: 0.3s;
+    padding: 12px;
+}
+
+.btn-upload:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 15px #ffffff55;
+    cursor: pointer;
+}
